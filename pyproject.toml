@@ -1,0 +1,29 @@
+[project]
+name = "pybiocore"
+version = "0.1.0"
+description = "your one stop shop for lion lanka 12560's frc biocore code!"
+readme = "README.md"
+authors = [
+    { name = "Lion Lanka", email = "enquiries@lionlanka.lk" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "robotpy==2027.1.0b1",
+]
+
+[dependency-groups]
+dev = [
+    "prek>=0.6.2",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
+]
+
+[tool.robotpy]
+robotpy_version = "2027.1.0b1"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py315"
